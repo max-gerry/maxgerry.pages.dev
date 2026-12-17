@@ -2,12 +2,336 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaxGerry's Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="MaxGerry - Engineering, Electronics and AI.">
+<title>MaxGerry | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: #e5edf8;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8,13,24,.85);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #54a9ff;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    color: #a5b4c8;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #54a9ff;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 130px 12% 80px;
+    background:
+      radial-gradient(ellipse at 75% 40%,
+      #174a8735, transparent 55%);
+}
+
+.tag {
+    color: #54a9ff;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    line-height: 1.15;
+    letter-spacing: -3px;
+}
+
+h1 span {
+    color: #54a9ff;
+}
+
+.hero p {
+    max-width: 540px;
+    color: #9baec5;
+    margin-top: 25px;
+    font-size: 17px;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: 1px solid #54a9ff;
+    transition: .25s;
+}
+
+.primary {
+    background: #328be5;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px #328be544;
+}
+
+section {
+    padding: 90px 12%;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #8294aa;
+    margin-bottom: 35px;
+}
+
+.about-box {
+    background: #111b2b;
+    border: 1px solid #26354b;
+    border-radius: 15px;
+    padding: 30px;
+    color: #a9bad0;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns:
+      repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: #111b2b;
+    border: 1px solid #26354b;
+    border-radius: 14px;
+    padding: 27px;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-6px);
+    border-color: #54a9ff;
+}
+
+.project h3 {
+    margin: 15px 0 10px;
+    color: #e8f2ff;
+}
+
+.project p {
+    color: #91a3ba;
+    font-size: 14px;
+}
+
+.project .number {
+    color: #54a9ff;
+    font-size: 13px;
+}
+
+.skills {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    padding: 9px 18px;
+    background: #14253a;
+    color: #8fc5ff;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+footer {
+    border-top: 1px solid #ffffff15;
+    padding: 30px;
+    text-align: center;
+    color: #65778e;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    nav {
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    .hero {
+        padding: 120px 7% 70px;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>Hello, World!</h1>
-    <p>欢迎来到我的个人网站！</p>
+
+<nav>
+    <a href="#" class="logo">Max<span>Gerry</span></a>
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="tag">WELCOME TO MY DIGITAL SPACE</div>
+
+    <h1>Hi, I'm<br><span>MaxGerry.</span></h1>
+
+    <p>
+        Exploring Engineering, Electronics and Artificial Intelligence.
+        Building things, learning new technologies,
+        and turning ideas into reality.
+    </p>
+
+    <div class="actions">
+        <a href="#projects" class="btn primary">
+            Explore Projects →
+        </a>
+        <a href="#about" class="btn">
+            About Me
+        </a>
+    </div>
+</header>
+
+<section id="about">
+    <h2 class="section-title">About Me.</h2>
+    <p class="subtitle">A little introduction</p>
+
+    <div class="about-box">
+        I'm an engineering enthusiast interested in
+        electronics, computer science and artificial intelligence.
+
+        <br><br>
+
+        I enjoy experimenting with hardware, exploring software,
+        and learning how technology works.
+
+        <br><br>
+
+        This website is my personal space to document
+        projects, ideas and discoveries.
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects.</h2>
+    <p class="subtitle">Things I'm building and exploring</p>
+
+    <div class="projects">
+
+        <div class="project">
+            <div class="number">PROJECT 01</div>
+            <h3>Project HubClock</h3>
+            <p>
+                A multifunctional desktop clock integrating
+                RTC, weather, date and information display.
+            </p>
+        </div>
+
+        <div class="project">
+            <div class="number">PROJECT 02</div>
+            <h3>Project Mouse</h3>
+            <p>
+                A custom wireless mouse project based on
+                ESP32, rechargeable battery and custom PCB design.
+            </p>
+        </div>
+
+        <div class="project">
+            <div class="number">PROJECT 03</div>
+            <h3>More Coming Soon</h3>
+            <p>
+                More experiments, ideas and engineering
+                projects are on the way.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Interests.</h2>
+    <p class="subtitle">Things I love exploring</p>
+
+    <div class="skills">
+        <span class="skill">Electronics</span>
+        <span class="skill">Engineering</span>
+        <span class="skill">Artificial Intelligence</span>
+        <span class="skill">Python</span>
+        <span class="skill">Embedded Systems</span>
+        <span class="skill">3D Modeling</span>
+        <span class="skill">Linux</span>
+    </div>
+</section>
+
+<footer>
+    © 2026 MaxGerry. Built with curiosity.
+</footer>
+
 </body>
 </html>
